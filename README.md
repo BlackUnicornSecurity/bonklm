@@ -302,7 +302,8 @@ Contributions are welcome! Please read our contributing guidelines before submit
 
 ## 📰 Release Notes
 
-**[Release Notes](./RELEASE-NOTES.md)** - Current release: **v1.0.0**. See
+**[Release Notes](./RELEASE-NOTES.md)** - Current release:
+**[v1.0.16](https://github.com/BlackUnicornSecurity/bonklm/releases/tag/v1.0.16)**. See
 [CHANGELOG.md](./CHANGELOG.md) for the per-sprint detail across the v0.3.0 → v0.7.0 → v1.0.0-rc.x
 history.
 
